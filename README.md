@@ -1,6 +1,6 @@
 # MLY1101_001V_T02_VillarFrancisca
 
-aller 2 — Matrices, Tensores y Clasificación con MNIST
+Taller 2 — Matrices, Tensores y Clasificación con MNIST
 
 Descripción
 
